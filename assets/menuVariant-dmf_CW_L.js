@@ -1,0 +1,1 @@
+import{w as e}from"./nutrition-t_VmIe5a.js";var t=t=>t.dietPreference??e(t.plantBased);function n(e,t){return e.menuVariant&&e.menuVariant.date===t?e.menuVariant.n:0}export{n,t};
